@@ -22,7 +22,7 @@ export const ADVIENTO_MESES_PREMIUM = 3;
 
 /** Fechas señaladas del camino (solo calendario litúrgico, comprobable). */
 export const ADVIENTO_HITOS = [
-  { fecha: 'Domingo 29 de noviembre', titulo: 'Primer domingo de Adviento', texto: 'Se abre la primera ventana. Primera vela de la corona.' },
+  { fecha: 'Domingo 29 de noviembre', titulo: 'Primer domingo de Adviento', texto: 'Empieza el calendario. Primera vela de la corona.' },
   { fecha: 'Domingo 6 de diciembre', titulo: 'Segundo domingo de Adviento', texto: 'Segunda vela de la corona.' },
   { fecha: 'Martes 8 de diciembre', titulo: 'La Inmaculada Concepción', texto: 'Solemnidad de la Virgen, en pleno Adviento.' },
   { fecha: 'Domingo 13 de diciembre', titulo: 'Tercer domingo, «Gaudete»', texto: 'El domingo de la alegría. Tercera vela.' },

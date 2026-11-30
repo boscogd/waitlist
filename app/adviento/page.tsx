@@ -145,7 +145,7 @@ export default function AdvientoPage() {
               </h2>
               <p className="text-texto/85 leading-relaxed">
                 El calendario está dentro de la app y es gratis. Entra con tu cuenta y lo verás en
-                Inicio. La primera ventana se abre el domingo 29 de noviembre.
+                Inicio. Empezó el domingo 29 de noviembre y puedes unirte cualquier día.
               </p>
               <StoreButtons where="adviento-inicio" align="start" />
               <p className="text-sm text-texto/70 leading-relaxed">
