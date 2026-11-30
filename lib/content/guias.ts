@@ -412,7 +412,7 @@ export const guias: Guia[] = [
       {
         heading: 'Los colores de las velas',
         paragraphs: [
-          'Lo más extendido son tres velas moradas y una rosa. El morado es el color litúrgico del Adviento, el que lleva el sacerdote en la misa. La vela rosa es la del tercer domingo, llamado «Gaudete» («alegraos»), en el que la liturgia invita a la alegría porque la Navidad ya está cerca.',
+          'Lo más extendido son tres velas moradas y una rosa. El morado es el color litúrgico del Adviento. La vela rosa es la del tercer domingo, llamado «Gaudete» («alegraos»), en el que la liturgia invita a la alegría porque la Navidad ya está cerca.',
           'No es la única forma: en muchas casas y parroquias se usan cuatro velas rojas, blancas o de cuatro colores distintos. Hay quien añade una quinta vela blanca en el centro, que se enciende en Nochebuena o el día de Navidad. Ninguna de estas costumbres es obligatoria.',
           'También es frecuente dar un nombre a cada vela (esperanza, paz, alegría y amor, por ejemplo). Es una costumbre popular que ayuda a rezar, no una norma de la Iglesia, y los nombres cambian de un lugar a otro.',
         ],
@@ -420,7 +420,7 @@ export const guias: Guia[] = [
       {
         heading: 'Cuándo se enciende cada vela',
         paragraphs: [
-          'Se enciende una vela nueva cada domingo de Adviento, y las anteriores se vuelven a encender con ella. Muchas familias lo hacen la tarde del sábado, cuando para la liturgia ya ha empezado el domingo. Durante la semana se pueden encender las velas que tocan cada vez que se reza junto a la corona, por ejemplo antes de cenar.',
+          'Se enciende una vela nueva cada domingo de Adviento, y las anteriores se vuelven a encender con ella. Durante la semana se pueden encender las velas que tocan cada vez que se reza junto a la corona, por ejemplo antes de cenar.',
           'En 2026 los domingos de Adviento son estos:',
         ],
         list: [
@@ -450,8 +450,8 @@ export const guias: Guia[] = [
       {
         heading: 'De dónde viene la costumbre',
         paragraphs: [
-          'La corona nació en Alemania. Su forma actual suele atribuirse a Johann Hinrich Wichern, un pastor luterano que en 1839 la usó en Hamburgo con los niños de un hogar de acogida para contar los días hasta la Navidad. Desde allí se extendió por las iglesias protestantes y, ya en el siglo XX, también entre los católicos.',
-          'Hoy la Iglesia católica la reconoce como una costumbre que ayuda a vivir el Adviento: el Directorio sobre la piedad popular y la liturgia habla de ella al tratar el Adviento, y el Bendicional incluye una bendición para la corona.',
+          'La corona nació en Alemania. Su forma actual suele atribuirse a Johann Hinrich Wichern, un pastor luterano que en 1839 la usó con los niños de una escuela que había fundado, para contar los días hasta la Navidad. Con el tiempo la costumbre se extendió por las iglesias protestantes y también entre los católicos.',
+          'Hoy es habitual verla en las parroquias y en muchas casas católicas durante el Adviento.',
         ],
       },
     ],
