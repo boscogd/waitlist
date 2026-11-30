@@ -8,10 +8,13 @@ import { SITE_URL } from '@/lib/constants';
 import {
   ADVIENTO_DIAS,
   ADVIENTO_FALLOS,
-  ADVIENTO_FAQS,
   ADVIENTO_HITOS,
   ADVIENTO_MESES_PREMIUM,
   ADVIENTO_MINIMO,
+  advientoFaqs,
+  advientoFase,
+  hoyEnMadrid,
+  type AdvientoFase,
 } from '@/lib/content/adviento';
 
 // =====================================================
@@ -21,12 +24,27 @@ import {
 // todo: no hay formulario ni se guarda ningún dato aquí. Las reglas están en
 // lib/content/adviento.ts y tienen que coincidir con las de la app. No
 // prometas aquí nada que la app no haga.
+//
+// La página cambia sola con la fecha (advientoFase): desde el 3 de diciembre
+// deja de ofrecer el regalo a quien llega nuevo, y después de Navidad dice que
+// el calendario ha terminado. Por eso se genera en cada visita: con caché, la
+// página podría seguir ofreciendo el regalo pasada la medianoche del día 2.
+
+export const dynamic = 'force-dynamic';
 
 const PAGE_URL = `${SITE_URL}/adviento`;
 const TITLE = 'Calendario de Adviento 2026: del 29 de noviembre a Navidad';
-const DESCRIPTION = `Un calendario de Adviento para rezar: del 29 de noviembre al 25 de diciembre, cada día una ventana con un reto, una intención y una oración en la app Refugio en la Palabra. Gratis, con ${ADVIENTO_MESES_PREMIUM} meses de Premium de regalo si completas ${ADVIENTO_MINIMO} de los ${ADVIENTO_DIAS} días.`;
+const BASE = 'Un calendario de Adviento para rezar: del 29 de noviembre al 25 de diciembre, cada día una ventana con un reto, una intención y una oración en la app Refugio en la Palabra.';
+const descripcion = (fase: AdvientoFase) =>
+  fase === 'abierto'
+    ? `${BASE} Gratis, con ${ADVIENTO_MESES_PREMIUM} meses de Premium de regalo si completas ${ADVIENTO_MINIMO} de los ${ADVIENTO_DIAS} días.`
+    : fase === 'sin-regalo'
+      ? `${BASE} Gratis: puedes unirte cualquier día y seguir hasta Navidad.`
+      : 'El Calendario de Adviento 2026 de Refugio en la Palabra terminó el día de Navidad: 27 días, del 29 de noviembre al 25 de diciembre, con un reto, una intención y una oración cada día.';
 
-export const metadata: Metadata = {
+export function generateMetadata(): Metadata {
+  const DESCRIPTION = descripcion(advientoFase(hoyEnMadrid()));
+  return {
   // Sin la marca detrás, para que quepa entero en Google.
   title: { absolute: TITLE },
   description: DESCRIPTION,
@@ -46,9 +64,10 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     images: ['/opengraph-image'],
   },
-};
+  };
+}
 
-const PASOS = [
+const pasos = (fase: AdvientoFase) => [
   {
     titulo: 'Abre la app',
     texto:
@@ -61,18 +80,21 @@ const PASOS = [
   },
   {
     titulo: 'Llega a Navidad',
-    texto: `Si completas ${ADVIENTO_MINIMO} de los ${ADVIENTO_DIAS} días, te regalamos ${ADVIENTO_MESES_PREMIUM} meses de Premium.`,
+    texto:
+      fase === 'abierto'
+        ? `Si completas ${ADVIENTO_MINIMO} de los ${ADVIENTO_DIAS} días, te regalamos ${ADVIENTO_MESES_PREMIUM} meses de Premium.`
+        : 'Con la última ventana, el día 25, el Niño Jesús llega a tu Belén.',
   },
 ];
 
-const jsonLd = [
+const jsonLd = (fase: AdvientoFase) => [
   {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
     '@id': `${PAGE_URL}#webpage`,
     url: PAGE_URL,
     name: 'Calendario de Adviento | Refugio en la Palabra',
-    description: DESCRIPTION,
+    description: descripcion(fase),
     inLanguage: 'es-ES',
     isPartOf: { '@id': `${SITE_URL}/#website` },
     about: { '@id': `${SITE_URL}/#app` },
@@ -80,7 +102,7 @@ const jsonLd = [
   {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    mainEntity: ADVIENTO_FAQS.map((f) => ({
+    mainEntity: advientoFaqs(fase).map((f) => ({
       '@type': 'Question',
       name: f.question,
       acceptedAnswer: { '@type': 'Answer', text: f.answer },
@@ -99,11 +121,14 @@ const jsonLd = [
 const h2Class = 'font-[family-name:var(--font-lora)] text-3xl font-semibold text-azul';
 
 export default function AdvientoPage() {
+  const fase = advientoFase(hoyEnMadrid());
+  const faqs = advientoFaqs(fase);
+
   return (
     <div className="min-h-screen bg-marfil flex flex-col">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd(fase)) }}
       />
       <ScrollProgress />
       <SiteHeader />
@@ -125,15 +150,31 @@ export default function AdvientoPage() {
                 ventana en la app: un reto, una intención por la que rezamos todos y una oración. Y
                 con cada día, una figura más en tu Belén. Lo hacemos nosotros también.
               </p>
-              <p className="text-lg text-texto/80 leading-relaxed">
-                A quien complete al menos{' '}
-                <strong className="text-azul">
-                  {ADVIENTO_MINIMO} de los {ADVIENTO_DIAS} días
-                </strong>{' '}
-                le regalamos{' '}
-                <strong className="text-azul">{ADVIENTO_MESES_PREMIUM} meses de Premium</strong>,
-                sin tarjeta y sin renovación.
-              </p>
+              {fase === 'abierto' && (
+                <p className="text-lg text-texto/80 leading-relaxed">
+                  A quien complete al menos{' '}
+                  <strong className="text-azul">
+                    {ADVIENTO_MINIMO} de los {ADVIENTO_DIAS} días
+                  </strong>{' '}
+                  le regalamos{' '}
+                  <strong className="text-azul">{ADVIENTO_MESES_PREMIUM} meses de Premium</strong>,
+                  sin tarjeta y sin renovación.
+                </p>
+              )}
+              {fase === 'sin-regalo' && (
+                <p className="text-lg text-texto/80 leading-relaxed">
+                  <strong className="text-azul">Puedes unirte hoy</strong> y llegar a Navidad con
+                  nosotros. El regalo de {ADVIENTO_MESES_PREMIUM} meses de Premium es para quien
+                  empezó antes del 3 de diciembre y complete {ADVIENTO_MINIMO} de los{' '}
+                  {ADVIENTO_DIAS} días: empezando ahora ya no da tiempo a ganarlo.
+                </p>
+              )}
+              {fase === 'terminado' && (
+                <p className="text-lg text-texto/80 leading-relaxed">
+                  <strong className="text-azul">El calendario de 2026 terminó el día de Navidad.</strong>{' '}
+                  Gracias a todos los que lo habéis rezado con nosotros.
+                </p>
+              )}
             </div>
 
             <div
@@ -141,12 +182,19 @@ export default function AdvientoPage() {
               className="bg-white rounded-2xl border border-azul/10 shadow-xl shadow-azul/5 p-6 sm:p-8 scroll-mt-28 space-y-5"
             >
               <h2 className="font-[family-name:var(--font-lora)] text-2xl font-semibold text-azul">
-                Para empezar no hay que apuntarse
+                {fase === 'terminado' ? 'La app sigue abierta todo el año' : 'Para empezar no hay que apuntarse'}
               </h2>
-              <p className="text-texto/85 leading-relaxed">
-                El calendario está dentro de la app y es gratis. Entra con tu cuenta y lo verás en
-                Inicio. Empezó el domingo 29 de noviembre y puedes unirte cualquier día.
-              </p>
+              {fase === 'terminado' ? (
+                <p className="text-texto/85 leading-relaxed">
+                  El calendario de este año ya ha terminado, pero en la app puedes seguir rezando
+                  cada día: el Evangelio del día, el Rosario y la Lectio Divina.
+                </p>
+              ) : (
+                <p className="text-texto/85 leading-relaxed">
+                  El calendario está dentro de la app y es gratis. Entra con tu cuenta y lo verás en
+                  Inicio. Empezó el domingo 29 de noviembre y puedes unirte cualquier día.
+                </p>
+              )}
               <StoreButtons where="adviento-inicio" align="start" />
               <p className="text-sm text-texto/70 leading-relaxed">
                 ¿Ya tienes la app y no te aparece? Actualízala, o ábrela en el navegador con tu
@@ -157,11 +205,12 @@ export default function AdvientoPage() {
         </section>
 
         {/* Cómo funciona */}
+        {fase !== 'terminado' && (
         <section className="px-6 py-16 bg-white/60 border-y border-azul/5">
           <div className="max-w-5xl mx-auto space-y-8">
             <h2 className={h2Class}>Cómo funciona</h2>
             <ol className="grid md:grid-cols-3 gap-6">
-              {PASOS.map((p, i) => (
+              {pasos(fase).map((p, i) => (
                 <li key={p.titulo} className="bg-marfil rounded-2xl border border-azul/10 p-6 space-y-3">
                   <span
                     aria-hidden="true"
@@ -176,6 +225,7 @@ export default function AdvientoPage() {
             </ol>
           </div>
         </section>
+        )}
 
         {/* El regalo, con sus condiciones */}
         <section className="px-6 py-16">
@@ -186,13 +236,13 @@ export default function AdvientoPage() {
                 Son {ADVIENTO_MESES_PREMIUM} meses de Premium en tu cuenta de la app.
               </li>
               <li>
-                Lo recibe quien complete en la app al menos {ADVIENTO_MINIMO} de los{' '}
+                Lo recibe quien {fase === 'terminado' ? 'haya completado' : 'complete'} en la app al menos {ADVIENTO_MINIMO} de los{' '}
                 {ADVIENTO_DIAS} días, entre el 29 de noviembre y el 25 de diciembre. Se pueden fallar{' '}
                 {ADVIENTO_FALLOS}.
               </li>
               <li>
                 Cada ventana se completa en su día, así que el último día para empezar y optar al
-                regalo es el miércoles 2 de diciembre.
+                regalo {fase === 'abierto' ? 'es' : 'fue'} el miércoles 2 de diciembre.
               </li>
               <li>
                 No hay que pedirlo: la app sabe qué días has completado y lo activamos en tu cuenta
@@ -207,6 +257,7 @@ export default function AdvientoPage() {
         </section>
 
         {/* Calendario */}
+        {fase !== 'terminado' && (
         <section className="px-6 py-16 bg-azul text-white">
           <div className="max-w-3xl mx-auto space-y-8">
             <h2 className="font-[family-name:var(--font-lora)] text-3xl font-semibold">
@@ -227,13 +278,14 @@ export default function AdvientoPage() {
             </ol>
           </div>
         </section>
+        )}
 
         {/* Preguntas */}
         <section className="px-6 py-16">
           <div className="max-w-3xl mx-auto space-y-6">
             <h2 className={h2Class}>Preguntas frecuentes</h2>
             <dl className="divide-y divide-azul/10 border-y border-azul/10">
-              {ADVIENTO_FAQS.map((f) => (
+              {faqs.map((f) => (
                 <div key={f.question} className="py-5">
                   <dt className="font-semibold text-azul">{f.question}</dt>
                   <dd className="text-texto/85 leading-relaxed mt-2">{f.answer}</dd>
@@ -245,7 +297,7 @@ export default function AdvientoPage() {
                 where="adviento-final"
                 className="inline-block bg-azul text-white px-8 py-4 rounded-lg font-medium hover:bg-azul-800 transition-colors shadow-sm"
               >
-                Abrir el calendario en la app
+                {fase === 'terminado' ? 'Abrir la app' : 'Abrir el calendario en la app'}
               </DownloadLink>
             </div>
           </div>

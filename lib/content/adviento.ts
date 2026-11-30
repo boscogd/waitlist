@@ -20,6 +20,30 @@ export const ADVIENTO_MINIMO = ADVIENTO_DIAS - ADVIENTO_FALLOS;
 /** Meses de Premium que se regalan. */
 export const ADVIENTO_MESES_PREMIUM = 3;
 
+/** Último día en que se puede empezar y todavía llegar al mínimo. */
+export const ADVIENTO_ULTIMO_DIA_REGALO = '2026-12-02';
+
+/**
+ * En qué momento está el calendario. La página cambia sola con la fecha para
+ * no ofrecer el regalo a quien ya no puede ganarlo:
+ * - 'abierto': quien empiece hoy aún puede ganar el regalo.
+ * - 'sin-regalo': el calendario sigue, pero empezando hoy ya no se llega.
+ * - 'terminado': pasó la Navidad.
+ */
+export type AdvientoFase = 'abierto' | 'sin-regalo' | 'terminado';
+
+/** `hoy` en formato AAAA-MM-DD, hora de Madrid. */
+export function advientoFase(hoy: string): AdvientoFase {
+  if (hoy <= ADVIENTO_ULTIMO_DIA_REGALO) return 'abierto';
+  if (hoy <= ADVIENTO_FIN) return 'sin-regalo';
+  return 'terminado';
+}
+
+/** La fecha de hoy en Madrid, AAAA-MM-DD. */
+export function hoyEnMadrid(): string {
+  return new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Madrid' }).format(new Date());
+}
+
 /** Fechas señaladas del camino (solo calendario litúrgico, comprobable). */
 export const ADVIENTO_HITOS = [
   { fecha: 'Domingo 29 de noviembre', titulo: 'Primer domingo de Adviento', texto: 'Empieza el calendario. Primera vela de la corona.' },
@@ -31,7 +55,23 @@ export const ADVIENTO_HITOS = [
   { fecha: 'Viernes 25 de diciembre', titulo: 'Navidad', texto: 'La última ventana: el Niño Jesús llega al Belén.' },
 ];
 
-export const ADVIENTO_FAQS = [
+/** Lo único que queda por responder cuando el calendario ya ha terminado. */
+const FAQS_TERMINADO = [
+  {
+    question: '¿Todavía puedo hacer el calendario?',
+    answer:
+      'No. El calendario de 2026 terminó el 25 de diciembre y sus ventanas ya no se pueden completar. La app sigue abierta todo el año para rezar cada día.',
+  },
+  {
+    question: '¿Cómo recibo los 3 meses de Premium?',
+    answer: `No tienes que pedirlos. Si completaste ${ADVIENTO_MINIMO} de los ${ADVIENTO_DIAS} días, los activamos en tu cuenta de la app después de Navidad. No hay que poner ninguna tarjeta y, cuando pasan los tres meses, el Premium se termina solo: no se renueva ni se cobra nada.`,
+  },
+];
+
+export const advientoFaqs = (fase: AdvientoFase) =>
+  fase === 'terminado' ? FAQS_TERMINADO : advientoFaqsEnMarcha(fase);
+
+const advientoFaqsEnMarcha = (fase: AdvientoFase) => [
   {
     question: '¿Qué tengo que hacer cada día?',
     answer:
@@ -43,7 +83,10 @@ export const ADVIENTO_FAQS = [
   },
   {
     question: '¿Puedo empezar con el calendario ya en marcha?',
-    answer: `Sí, puedes empezar cualquier día y seguir hasta Navidad. Para optar al regalo solo se pueden fallar ${ADVIENTO_FALLOS} días, así que el último día para empezar y recibirlo es el miércoles 2 de diciembre.`,
+    answer:
+      fase === 'abierto'
+        ? `Sí, puedes empezar cualquier día y seguir hasta Navidad. Para optar al regalo solo se pueden fallar ${ADVIENTO_FALLOS} días, así que el último día para empezar y recibirlo es el miércoles 2 de diciembre.`
+        : `Sí, puedes empezar cualquier día y seguir hasta Navidad. El regalo ya no se puede ganar empezando ahora: solo se pueden fallar ${ADVIENTO_FALLOS} días, y el último día para empezar y recibirlo fue el miércoles 2 de diciembre.`,
   },
   {
     question: '¿Cómo recibo los 3 meses de Premium?',
