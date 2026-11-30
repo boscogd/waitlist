@@ -383,6 +383,109 @@ export const guias: Guia[] = [
     appNote:
       'En la app tienes cada día el Evangelio y las lecturas de la misa, con una reflexión que los conecta con tu vida cotidiana.',
   },
+  {
+    slug: 'corona-de-adviento',
+    appHook:
+      '¿Buscas el Evangelio de este domingo para leerlo junto a la corona? Está en la app.',
+    title: 'Corona de Adviento: qué significa y cómo rezar al encender cada vela',
+    metaTitle: 'Corona de Adviento: significado, velas y cómo rezarla',
+    shortTitle: 'La corona de Adviento',
+    description:
+      'Qué es la corona de Adviento, qué significan sus cuatro velas y sus colores, cuándo se enciende cada una y una forma sencilla de rezar en casa cada domingo.',
+    published: '2026-11-30',
+    updated: '2026-11-30',
+    minutes: 5,
+    intro: [
+      'La corona de Adviento es un círculo de ramas verdes con cuatro velas que se encienden una a una, una más cada domingo de Adviento, hasta que las cuatro arden juntas el domingo anterior a la Navidad.',
+      'Sirve para contar las semanas que faltan y para rezar en casa mientras se espera: cada domingo hay un poco más de luz, porque se acerca el nacimiento de Jesús.',
+    ],
+    sections: [
+      {
+        heading: 'Qué significa cada parte',
+        list: [
+          'El círculo no tiene principio ni fin: recuerda que Dios es eterno y que su amor no se acaba.',
+          'Las ramas verdes, que no pierden la hoja en invierno, hablan de la vida y de la esperanza.',
+          'Las cuatro velas son los cuatro domingos de Adviento.',
+          'La luz que crece cada semana recuerda a Cristo, luz del mundo, que está cada vez más cerca.',
+        ],
+      },
+      {
+        heading: 'Los colores de las velas',
+        paragraphs: [
+          'Lo más extendido son tres velas moradas y una rosa. El morado es el color litúrgico del Adviento, el que lleva el sacerdote en la misa. La vela rosa es la del tercer domingo, llamado «Gaudete» («alegraos»), en el que la liturgia invita a la alegría porque la Navidad ya está cerca.',
+          'No es la única forma: en muchas casas y parroquias se usan cuatro velas rojas, blancas o de cuatro colores distintos. Hay quien añade una quinta vela blanca en el centro, que se enciende en Nochebuena o el día de Navidad. Ninguna de estas costumbres es obligatoria.',
+          'También es frecuente dar un nombre a cada vela (esperanza, paz, alegría y amor, por ejemplo). Es una costumbre popular que ayuda a rezar, no una norma de la Iglesia, y los nombres cambian de un lugar a otro.',
+        ],
+      },
+      {
+        heading: 'Cuándo se enciende cada vela',
+        paragraphs: [
+          'Se enciende una vela nueva cada domingo de Adviento, y las anteriores se vuelven a encender con ella. Muchas familias lo hacen la tarde del sábado, cuando para la liturgia ya ha empezado el domingo. Durante la semana se pueden encender las velas que tocan cada vez que se reza junto a la corona, por ejemplo antes de cenar.',
+          'En 2026 los domingos de Adviento son estos:',
+        ],
+        list: [
+          'Primer domingo, 29 de noviembre: una vela.',
+          'Segundo domingo, 6 de diciembre: dos velas.',
+          'Tercer domingo («Gaudete»), 13 de diciembre: tres velas, con la rosa.',
+          'Cuarto domingo, 20 de diciembre: las cuatro.',
+        ],
+      },
+      {
+        heading: 'Cómo rezar en casa al encender la vela',
+        ordered: true,
+        appTip:
+          'El Evangelio de cada domingo está en la app, con una reflexión breve que puedes leer en voz alta.',
+        paragraphs: [
+          'No hay una única oración fijada para casa. Esta forma es sencilla y lleva unos cinco minutos:',
+        ],
+        list: [
+          'Reuníos alrededor de la corona y empezad con la señal de la cruz.',
+          'Alguien enciende la vela o las velas de esa semana. Pueden turnarse los niños.',
+          'Leed un pasaje breve: el Evangelio de ese domingo es una buena elección.',
+          'Dejad un momento de silencio y, quien quiera, dice por quién o por qué quiere rezar esa semana.',
+          'Rezad juntos el Padrenuestro.',
+          'Terminad con una oración corta, como «Ven, Señor Jesús», y la señal de la cruz.',
+        ],
+      },
+      {
+        heading: 'De dónde viene la costumbre',
+        paragraphs: [
+          'La corona nació en Alemania. Su forma actual suele atribuirse a Johann Hinrich Wichern, un pastor luterano que en 1839 la usó en Hamburgo con los niños de un hogar de acogida para contar los días hasta la Navidad. Desde allí se extendió por las iglesias protestantes y, ya en el siglo XX, también entre los católicos.',
+          'Hoy la Iglesia católica la reconoce como una costumbre que ayuda a vivir el Adviento: el Directorio sobre la piedad popular y la liturgia habla de ella al tratar el Adviento, y el Bendicional incluye una bendición para la corona.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: '¿Es obligatorio poner la corona de Adviento?',
+        answer:
+          'No. Es una costumbre, no una obligación. Ayuda a vivir el Adviento en casa, pero se puede vivir igual de bien sin ella.',
+      },
+      {
+        question: '¿Hay que bendecir la corona?',
+        answer:
+          'No es necesario, aunque es habitual. Muchas parroquias bendicen las coronas el primer domingo de Adviento, y también se puede rezar en casa una oración de bendición antes de encender la primera vela.',
+      },
+      {
+        question: '¿En qué orden se encienden las velas?',
+        answer:
+          'Si tienes tres moradas y una rosa, se empieza por una morada, la segunda semana se añade otra morada, la tercera la rosa y la cuarta la morada que queda. Si todas son del mismo color, el orden da igual: lo importante es añadir una cada domingo.',
+      },
+      {
+        question: '¿Puedo empezar la corona si el Adviento ya ha comenzado?',
+        answer:
+          'Sí. Enciende las velas que correspondan a la semana en la que estás y sigue desde ahí hasta Navidad.',
+      },
+      {
+        question: '¿Hasta cuándo se deja puesta?',
+        answer:
+          'Las cuatro velas se encienden hasta la Navidad. Hay quien la retira entonces y quien la deja durante el tiempo de Navidad, a veces con una vela blanca en el centro. Las dos cosas son correctas.',
+      },
+    ],
+    appNote:
+      'En la app tienes cada día el Evangelio y las lecturas de la misa, también los de los domingos de Adviento, con una reflexión que los conecta con tu vida cotidiana.',
+    related: { href: '/adviento', label: 'Calendario de Adviento 2026 en la app' },
+  },
 ];
 
 export function getGuia(slug: string): Guia | undefined {
