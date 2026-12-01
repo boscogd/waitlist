@@ -486,6 +486,103 @@ export const guias: Guia[] = [
       'En la app tienes cada día el Evangelio y las lecturas de la misa, también los de los domingos de Adviento, con una reflexión que los conecta con tu vida cotidiana.',
     related: { href: '/adviento', label: 'Calendario de Adviento 2026 en la app' },
   },
+  {
+    slug: 'inmaculada-concepcion',
+    related: { href: '/rosario-de-hoy', label: 'Ver qué misterios del rosario se rezan hoy' },
+    appHook: '¿Quieres rezar el rosario el día de la Inmaculada? En la app lo tienes guiado con audio.',
+    title: 'Inmaculada Concepción: qué se celebra el 8 de diciembre y cómo vivirlo',
+    metaTitle: 'Inmaculada Concepción: qué se celebra el 8 de diciembre',
+    shortTitle: 'La Inmaculada Concepción',
+    description:
+      'Qué significa la Inmaculada Concepción, por qué se celebra el 8 de diciembre, si hay que ir a misa y cómo vivir el día: la novena, el rosario y una oración.',
+    published: '2026-12-02',
+    updated: '2026-12-02',
+    minutes: 5,
+    intro: [
+      'El 8 de diciembre la Iglesia celebra que la Virgen María fue preservada del pecado original desde el primer instante de su vida, porque iba a ser la madre de Jesús. Eso es lo que significa «Inmaculada Concepción»: concebida sin mancha.',
+      'Es fácil confundirlo: la fiesta no habla de cómo María concibió a Jesús, sino de cómo fue concebida ella. La concepción de Jesús se celebra en la Anunciación, el 25 de marzo.',
+    ],
+    sections: [
+      {
+        heading: 'Qué enseña la Iglesia',
+        paragraphs: [
+          'La Iglesia enseña que todos nacemos con el pecado original, heredado de Adán y Eva, y que el bautismo nos libra de él. De María cree algo distinto: que Dios la libró antes, desde que empezó a existir, para que fuera la madre de su Hijo.',
+          'Esto no quiere decir que María no necesitara a Cristo. Ella también fue salvada por él, pero de otra manera: a nosotros se nos limpia del pecado, y a ella se la preservó de caer en él. El Catecismo de la Iglesia Católica lo explica en los números 490 a 493.',
+          'El papa Pío IX lo definió como dogma el 8 de diciembre de 1854, en la bula «Ineffabilis Deus». No fue una idea nueva: la fiesta se celebraba desde hacía siglos y los cristianos llevaban mucho tiempo creyéndolo.',
+        ],
+      },
+      {
+        heading: 'Por qué el 8 de diciembre',
+        paragraphs: [
+          'Porque la Iglesia celebra el nacimiento de María el 8 de septiembre, y el 8 de diciembre cae justo nueve meses antes.',
+          'El Evangelio que se lee en la misa de ese día es el de la Anunciación (Lucas 1, 26-38), en el que el ángel saluda a María como «llena de gracia».',
+        ],
+      },
+      {
+        heading: '¿Hay que ir a misa?',
+        paragraphs: [
+          'En España, sí. La Inmaculada es solemnidad y día de precepto: los católicos están llamados a ir a misa igual que un domingo. También vale la misa de la víspera por la tarde.',
+          'En otros países depende de lo que hayan establecido sus obispos, así que conviene preguntarlo en la parroquia.',
+          'En España es además fiesta nacional, y la Inmaculada es patrona del país. En 2026 el 8 de diciembre cae en martes.',
+        ],
+      },
+      {
+        heading: 'Cómo vivir el día',
+        appTip:
+          'El Rosario guiado de la app va diciendo cada oración con audio. Entre las novenas de la app hay también una a la Inmaculada.',
+        list: [
+          'Ve a misa. Es lo principal del día.',
+          'Reza el rosario, solo o en familia. Es la oración a María más extendida.',
+          'Si rezas la novena, termina la víspera: se reza del 29 de noviembre al 7 de diciembre.',
+          'Mira si tu parroquia tiene vigilia de la Inmaculada la noche del 7 de diciembre. Es una costumbre muy extendida en España.',
+          'Reza una oración breve a María, como la que tienes aquí debajo.',
+        ],
+      },
+      {
+        heading: 'Una oración para ese día',
+        paragraphs: [
+          'Esta oración tradicional es de las más conocidas en español:',
+          '«Bendita sea tu pureza y eternamente lo sea, pues todo un Dios se recrea en tan graciosa belleza. A ti, celestial Princesa, Virgen sagrada María, yo te ofrezco en este día alma, vida y corazón. Mírame con compasión, no me dejes, Madre mía.»',
+          'También es costumbre la jaculatoria «Ave María purísima», a la que se responde «sin pecado concebida».',
+        ],
+      },
+      {
+        heading: 'Lourdes y la Medalla Milagrosa',
+        paragraphs: [
+          'Dos devociones muy queridas están unidas a la Inmaculada. La Medalla Milagrosa, que nace de las apariciones a santa Catalina Labouré en París en 1830, lleva la oración «Oh María, sin pecado concebida, ruega por nosotros que recurrimos a ti».',
+          'Y en Lourdes, en 1858, cuatro años después de la definición del dogma, la Virgen dijo a santa Bernardita: «Yo soy la Inmaculada Concepción».',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: '¿La Inmaculada Concepción es lo mismo que la virginidad de María?',
+        answer:
+          'No. La Inmaculada Concepción dice que María fue concebida sin pecado original en el seno de su madre. Que María concibió a Jesús siendo virgen es otra verdad de fe distinta, que se recuerda en la Anunciación, el 25 de marzo.',
+      },
+      {
+        question: '¿Es obligatorio ir a misa el 8 de diciembre?',
+        answer:
+          'En España sí: es día de precepto, como un domingo, y vale también la misa de la víspera por la tarde. En otros países depende de lo que hayan establecido sus obispos.',
+      },
+      {
+        question: '¿El 8 de diciembre es festivo en España?',
+        answer: 'Sí, es fiesta nacional. En 2026 cae en martes.',
+      },
+      {
+        question: '¿Cuándo se reza la novena a la Inmaculada?',
+        answer:
+          'Los nueve días anteriores a la fiesta: del 29 de noviembre al 7 de diciembre. Si llegas tarde, puedes unirte los días que queden o rezarla en otro momento del año.',
+      },
+      {
+        question: '¿Desde cuándo es dogma la Inmaculada Concepción?',
+        answer:
+          'Desde el 8 de diciembre de 1854, cuando el papa Pío IX lo definió en la bula «Ineffabilis Deus». La fiesta se celebraba desde siglos antes.',
+      },
+    ],
+    appNote:
+      'En la app, el Rosario guiado con audio va diciendo cada oración: eliges los misterios y solo tienes que seguirlo.',
+  },
 ];
 
 export function getGuia(slug: string): Guia | undefined {
