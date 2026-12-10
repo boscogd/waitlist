@@ -706,7 +706,7 @@ function getCodeReminderTemplate(name: string, code: string): string {
             <ul style="color: #1F2937; font-size: 16px; line-height: 1.8; padding-left: 20px;">
               <li><strong>Rosario guiado</strong> con audio y meditaciones</li>
               <li><strong>Evangelio del día</strong> con reflexiones diarias</li>
-              <li><strong>Compañero de fe</strong> para resolver tus dudas sobre doctrina</li>
+              <li><strong>Refu</strong>, el asistente con inteligencia artificial para resolver tus dudas de fe</li>
               <li><strong>Experiencia sin anuncios</strong></li>
             </ul>
 
