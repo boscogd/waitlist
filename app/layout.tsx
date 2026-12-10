@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     template: "%s | Refugio en la Palabra",
   },
   description:
-    "Tu espacio diario para orar y crecer en la fe. Rosario guiado con audio, Evangelio del día comentado, sistema de logros y compañero de fe disponible 24/7. La app católica hecha por católicos, para católicos.",
+    "Tu espacio diario para orar y crecer en la fe. Rosario guiado con audio, Evangelio del día comentado, sistema de logros y Refu, un asistente con inteligencia artificial para tus dudas de fe. La app católica hecha por católicos, para católicos.",
   keywords: [
     "app católica",
     "rosario guiado",
@@ -38,7 +38,8 @@ export const metadata: Metadata = {
     "oración diaria",
     "meditación católica",
     "lectio divina",
-    "compañero de fe",
+    "Refu",
+    "asistente católico con inteligencia artificial",
     "fe católica",
     "espiritualidad cristiana",
     "guía católico",
@@ -73,7 +74,7 @@ export const metadata: Metadata = {
     siteName: "Refugio en la Palabra",
     title: "Refugio en la Palabra | App Católica de Oración",
     description:
-      "Tu espacio diario para orar, comprender y avanzar con sentido. Rosario guiado, Evangelio comentado y compañero de fe disponible 24/7.",
+      "Tu espacio diario para orar, comprender y avanzar con sentido. Rosario guiado, Evangelio comentado y Refu, un asistente con inteligencia artificial para tus dudas de fe.",
     images: [
       {
         url: "/opengraph-image",
@@ -87,7 +88,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Refugio en la Palabra | App Católica de Oración",
     description:
-      "Tu espacio diario para orar, comprender y avanzar con sentido. Rosario guiado, Evangelio comentado y compañero de fe disponible 24/7.",
+      "Tu espacio diario para orar, comprender y avanzar con sentido. Rosario guiado, Evangelio comentado y Refu, un asistente con inteligencia artificial para tus dudas de fe.",
     images: ["/opengraph-image"],
     creator: "@refugioenlapalabra",
   },
@@ -124,7 +125,7 @@ const jsonLd = [
     },
     image: `${SITE_URL}/aida-bosco.jpg`,
     description:
-      "App católica de oración y crecimiento en la fe: Rosario guiado con audio, Evangelio del día comentado y compañero de fe disponible 24/7.",
+      "App católica de oración y crecimiento en la fe: Rosario guiado con audio, Evangelio del día comentado y Refu, un asistente con inteligencia artificial para tus dudas de fe.",
     disambiguatingDescription:
       "La app católica de oración creada por Aida y Bosco en España, disponible en Google Play y en refugioenlapalabra.com.",
     email: "info@refugioenlapalabra.com",
@@ -165,7 +166,7 @@ const jsonLd = [
       priceCurrency: "EUR",
     },
     description:
-      "App católica con rosario guiado, evangelio diario y compañero de fe para resolver tus dudas.",
+      "App católica con rosario guiado, evangelio diario y Refu, un asistente con inteligencia artificial para resolver tus dudas.",
     author: { "@id": ORG_ID },
     publisher: { "@id": ORG_ID },
   },

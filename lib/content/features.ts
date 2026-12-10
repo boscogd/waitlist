@@ -44,14 +44,14 @@ export const features: Feature[] = [
   },
   {
     icon: '/icons/chat-icon.png',
-    iconAlt: 'Compañero de fe que responde dudas sobre la fe católica 24/7',
-    title: 'Compañero de fe',
+    iconAlt: 'Refu, el asistente que responde dudas sobre la fe católica 24/7',
+    title: 'Refu',
     description:
-      'Un asistente formado en doctrina católica que responde tus dudas sobre fe, moral y vida cristiana. Disponible 24/7 cuando necesites orientación.',
+      'Un asistente de inteligencia artificial formado en doctrina católica que responde tus dudas sobre fe, moral y vida cristiana. Disponible 24/7 cuando necesites orientación.',
     bullets: ['Basado en el Catecismo', 'Te anima a hablar con un sacerdote', 'Disponible siempre'],
     video: '/app/video/companero.mp4',
     poster: '/app/video/companero.jpg',
-    videoLabel: 'Conversación con el Compañero de fe',
+    videoLabel: 'Conversación con Refu',
   },
   {
     icon: '/icons/logros-icon.png',

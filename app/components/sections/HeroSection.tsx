@@ -43,7 +43,7 @@ export default function HeroSection() {
             </h1>
 
             <p className="text-lg sm:text-xl text-texto/80 max-w-md sm:max-w-xl mx-auto lg:mx-0 leading-relaxed px-2 sm:px-0">
-              El Rosario guiado con audio, el Evangelio del día comentado y un compañero de fe con inteligencia artificial que responde tus dudas a partir del Catecismo. En español, de principio a fin.
+              El Rosario guiado con audio, el Evangelio del día comentado y Refu, un asistente de inteligencia artificial que responde tus dudas a partir del Catecismo. En español, de principio a fin.
             </p>
 
             {/* CTA Principal: Google Play (Android) + iPhone y ordenador */}

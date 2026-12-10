@@ -281,7 +281,7 @@ export const guias: Guia[] = [
       {
         heading: 'Errores frecuentes',
         appTip:
-          'Si un pasaje te deja con dudas, puedes preguntarlas al Compañero de fe de la app, que responde a partir del Catecismo y la Escritura. Es una inteligencia artificial y puede equivocarse: no sustituye a un sacerdote.',
+          'Si un pasaje te deja con dudas, puedes preguntarlas a Refu, el asistente de la app, que responde a partir del Catecismo y la Escritura. Es una inteligencia artificial y puede equivocarse: no sustituye a un sacerdote.',
         list: [
           'Elegir un texto demasiado largo. Con unos pocos versículos basta.',
           'Convertirla en un estudio: buscar datos y comentarios en vez de escuchar.',
@@ -348,7 +348,7 @@ export const guias: Guia[] = [
       {
         heading: 'Si no entiendes el pasaje',
         appTip:
-          'En la app, cada Evangelio lleva una reflexión, y las dudas que te queden puedes preguntarlas al Compañero de fe. Es una inteligencia artificial y puede equivocarse: no sustituye a un sacerdote.',
+          'En la app, cada Evangelio lleva una reflexión, y las dudas que te queden puedes preguntarlas a Refu, el asistente de la app. Es una inteligencia artificial y puede equivocarse: no sustituye a un sacerdote.',
         paragraphs: [
           'Pasa a menudo: hay textos difíciles, parábolas que desconciertan y costumbres de otra época. Ayuda leer un comentario breve, mirar el contexto (qué pasa justo antes y después) o preguntar a un sacerdote o a alguien con formación.',
           'No hace falta entenderlo todo para que el rato sirva. Basta con una frase que se te quede.',

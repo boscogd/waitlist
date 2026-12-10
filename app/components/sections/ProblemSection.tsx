@@ -21,7 +21,7 @@ const PAINS = [
     pain: 'Dudas sin respuesta',
     detail: 'Tienes preguntas sobre la fe y no siempre hay alguien a quien preguntárselas.',
     answer:
-      'El Compañero de fe responde a cualquier hora a partir del Catecismo, y te anima a hablar con un sacerdote cuando hace falta.',
+      'Refu, el asistente de inteligencia artificial de la app, responde a cualquier hora a partir del Catecismo, y te anima a hablar con un sacerdote cuando hace falta.',
   },
   {
     icon: '/icons/mundo-icon.png',

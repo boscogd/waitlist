@@ -169,7 +169,7 @@ export default function QuienesSomosPage() {
             <p className="text-texto/85 leading-relaxed">
               Es una aplicación para el móvil y el ordenador con la que puedes rezar el Rosario
               guiado con audio, leer el Evangelio del día con un comentario, hacer Lectio Divina y
-              preguntar tus dudas de fe a un Compañero de fe: un asistente de inteligencia
+              preguntar tus dudas de fe a Refu: un asistente de inteligencia
               artificial que responde a partir del Catecismo, la Sagrada Escritura y el Magisterio.
               Está en español de principio a fin.
             </p>
