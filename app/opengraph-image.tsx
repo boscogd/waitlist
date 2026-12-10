@@ -117,7 +117,7 @@ export default async function Image() {
               color: '#4B5563',
             }}
           >
-            Rosario guiado · Evangelio del día · Lectio Divina
+            Rosario guiado · Evangelio del día · Refu
           </div>
         </div>
 
