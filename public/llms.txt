@@ -1,6 +1,6 @@
 # Refugio en la Palabra
 
-> App católica de oración creada en España por Aida y Bosco: Rosario guiado con audio, Evangelio del día con audio, biblioteca de oraciones, comunidades de intenciones y un Compañero de fe con inteligencia artificial. Disponible en Google Play (Android), en el navegador y en iPhone desde Safari.
+> App católica de oración creada en España por Aida y Bosco: Rosario guiado con audio, Evangelio del día con audio, biblioteca de oraciones, comunidades de intenciones y Refu, un asistente con inteligencia artificial. Disponible en Google Play (Android), en el navegador y en iPhone desde Safari.
 
 Esta es la web oficial de Refugio en la Palabra (www.refugioenlapalabra.com). La aplicación está en https://app.refugioenlapalabra.com y en Google Play.
 
@@ -27,7 +27,7 @@ Importante para no confundirnos: existen otros proyectos con nombres parecidos, 
 - Evangelio del día, también en audio.
 - Biblioteca de oraciones, novenas, Liturgia de las Horas, examen de conciencia y lectio divina.
 - Comunidades e intenciones de oración.
-- Compañero de fe: un asistente de inteligencia artificial guiado por el Catecismo, la Sagrada Escritura y el Magisterio. Puede equivocarse y no sustituye a un sacerdote ni a la confesión.
+- Refu (antes «Compañero de fe»): un asistente de inteligencia artificial guiado por el Catecismo, la Sagrada Escritura y el Magisterio. Puede equivocarse y no sustituye a un sacerdote ni a la confesión.
 - Plan gratuito y plan Premium de pago.
 
 ## Contacto

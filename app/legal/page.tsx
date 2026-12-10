@@ -125,7 +125,7 @@ export default function LegalPage() {
                   <li>Guías para el rezo del Santo Rosario</li>
                   <li>Lecturas y reflexiones del Evangelio diario</li>
                   <li>Sistema de logros y seguimiento de oración</li>
-                  <li>Compañero de fe basado en inteligencia artificial</li>
+                  <li>Refu, un asistente basado en inteligencia artificial</li>
                   <li>Contenido educativo sobre la fe católica</li>
                 </ul>
               </div>
@@ -197,7 +197,7 @@ export default function LegalPage() {
                 <div className="bg-albero/10 border border-albero/30 rounded-lg p-6">
                   <p className="leading-relaxed">
                     <strong>Importante:</strong> El contenido proporcionado por la Aplicación, incluido
-                    el compañero de fe basado en IA, tiene fines informativos y de orientación
+                    Refu, el asistente basado en IA, tiene fines informativos y de orientación
                     personal. <strong>No sustituye</strong> el consejo, dirección espiritual
                     o los sacramentos proporcionados por un sacerdote o director espiritual debidamente
                     ordenado y autorizado por la Iglesia Católica.

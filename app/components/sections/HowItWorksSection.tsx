@@ -18,7 +18,7 @@ const STEPS = [
   {
     title: 'Reza acompañado cada día',
     description:
-      'Rosario guiado, Evangelio comentado y tu compañero de fe siempre a mano para crecer día a día.',
+      'Rosario guiado, Evangelio comentado y Refu, el asistente con inteligencia artificial, siempre a mano para resolver tus dudas y crecer día a día.',
   },
 ];
 
